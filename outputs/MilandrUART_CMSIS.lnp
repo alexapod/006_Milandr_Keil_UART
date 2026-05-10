@@ -1,0 +1,11 @@
+--cpu Cortex-M3
+".\outputs\main.o"
+".\outputs\startup_mdr32f9q2i.o"
+".\outputs\system_mdr32f9q2i.o"
+".\outputs\mdr32fxqi_port.o"
+".\outputs\mdr32fxqi_rst_clk.o"
+".\outputs\mdr32fxqi_uart.o"
+--strict --scatter ".\outputs\MilandrUART_CMSIS.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\MilandrUART_CMSIS.map" -o .\outputs\MilandrUART_CMSIS.axf
